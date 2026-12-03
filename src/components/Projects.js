@@ -4,7 +4,6 @@ import projectsData from "../data/projectsData";
 
 const Projects = () => {
   const [activeProject, setActiveProject] = useState(null);
-  const [showAll, setShowAll] = useState(false);
 
   // Disable scroll when project preview is open
   useEffect(() => {
@@ -19,7 +18,7 @@ const Projects = () => {
     };
   }, [activeProject]);
 
-  const displayedProjects = showAll ? projectsData : projectsData.slice(0, 4);
+  const displayedProjects = projectsData;
 
   return (
     <section id="work" className="relative py-16 bg-transparent">
@@ -40,7 +39,7 @@ const Projects = () => {
             <motion.article
               key={project.id}
               onClick={() => setActiveProject(project)}
-              className={`group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl border border-black/5 dark:border-white/5 bg-white dark:bg-dark-card p-2 sm:p-4 shadow-sm hover:border-black/10 dark:hover:border-white/10 hover:shadow-md transition-all duration-300 flex flex-col justify-between h-full ${!showAll && index === 3 ? 'lg:hidden' : ''}`}
+              className="group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl border border-black/5 dark:border-white/5 bg-white dark:bg-dark-card p-2 sm:p-4 shadow-sm hover:border-black/10 dark:hover:border-white/10 hover:shadow-md transition-all duration-300 flex flex-col justify-between h-full"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -48,7 +47,7 @@ const Projects = () => {
               whileHover={{ y: -4 }}
             >
               <div className="h-28 sm:h-48 w-full overflow-hidden rounded-xl sm:rounded-2xl bg-gray-50 dark:bg-dark-hover relative border border-black/5 dark:border-white/5 flex items-center justify-center">
-                <img src={project.image} alt={project.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+                <img src={project.image} alt={project.imageAlt} loading="lazy" className={`w-full h-full ${project.imageFit === 'contain' ? 'object-contain bg-white p-3' : 'object-cover'} transition-transform duration-500 group-hover:scale-[1.03]`} />
                 <span className="absolute top-3 left-3 inline-block px-2.5 py-0.5 bg-gray-900/90 dark:bg-white/90 text-white dark:text-gray-900 text-[10px] font-bold uppercase tracking-wider rounded-full shadow-sm">{project.type}</span>
               </div>
               <div className="p-2 sm:p-3 flex-1 flex flex-col justify-between">
@@ -83,31 +82,7 @@ const Projects = () => {
           ))}
         </div>
 
-        {projectsData.length > 3 && (
-          <motion.div
-            id="projects-button-container"
-            className="mt-12 text-center"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-          >
-            <button
-              onClick={() => {
-                if (showAll) {
-                  setShowAll(false);
-                  setTimeout(() => {
-                    document.getElementById('projects-button-container')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                  }, 50);
-                } else {
-                  setShowAll(true);
-                }
-              }}
-              className="btn-outline"
-            >
-              {showAll ? "Show Less" : "Show More"}
-            </button>
-          </motion.div>
-        )}
+
       </div>
 
       <AnimatePresence>
@@ -153,11 +128,11 @@ const Projects = () => {
                  {/* Info Credentials / Client / Timeline details */}
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   {[
-                    { label: "My Role", value: activeProject.role || "Developer" },
-                    { label: "Team", value: activeProject.teamSize || "Individual" },
-                    { label: "Timeline", value: activeProject.duration || "N/A" },
-                    { label: "Client", value: activeProject.client || "Freelance" }
-                  ].map((info, idx) => (
+                    { label: "My Role", value: activeProject.role },
+                    { label: "Team", value: activeProject.teamSize },
+                    { label: "Timeline", value: activeProject.duration },
+                    { label: "Context", value: activeProject.client }
+                  ].filter(info => info.value).map((info, idx) => (
                     <div key={idx} className="rounded-xl border border-black/5 dark:border-white/5 bg-gray-50 dark:bg-dark-hover/50 p-2 sm:p-3 flex flex-col justify-center">
                       <p className="text-[9px] sm:text-[10px] text-gray-400 dark:text-gray-500 uppercase font-semibold tracking-wider">{info.label}</p>
                       <p className="mt-0.5 sm:mt-1 text-[10px] sm:text-xs font-bold text-gray-900 dark:text-white break-words leading-tight" title={info.value}>{info.value}</p>
