@@ -166,7 +166,7 @@ const About = () => {
             <h3 className="text-xs font-semibold mb-2 uppercase tracking-widest text-gray-500 dark:text-gray-400">Introduction</h3>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 text-gray-900 dark:text-white tracking-tight font-display">About me</h2>
             <p className="text-sm sm:text-base leading-relaxed text-gray-600 dark:text-gray-400 max-w-2xl font-light">
-              I am a passionate IT Undergraduate at SLIIT specializing in software development, UI/UX design, and Human-Computer Interaction (HCI). I love building intuitive, user-centered web applications and exploring modern software solutions.
+              I am an IT undergraduate at SLIIT focused on full-stack development. My projects include business dashboards, service websites and mobile applications. I enjoy connecting frontend interfaces with application logic, authentication and databases, with attention to usability and maintainable code.
             </p>
           </motion.div>
         </motion.div>
@@ -186,8 +186,8 @@ const About = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
               </svg>
             </div>
-            <h3 className="text-[12px] sm:text-base font-bold mb-1 sm:mb-2 text-gray-900 dark:text-white tracking-tight">Languages</h3>
-            <p className="text-[10px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug sm:leading-relaxed font-light">HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS, Node.js, Express.js, MongoDB, SQL</p>
+            <h3 className="text-[12px] sm:text-base font-bold mb-1 sm:mb-2 text-gray-900 dark:text-white tracking-tight">Development Stack</h3>
+            <p className="text-[10px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug sm:leading-relaxed font-light">React, Next.js, JavaScript, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB</p>
           </motion.div>
 
           {/* Education Card */}
@@ -222,7 +222,7 @@ const About = () => {
               </svg>
             </div>
             <h3 className="text-[12px] sm:text-base font-bold mb-1 sm:mb-2 text-gray-900 dark:text-white tracking-tight">Projects</h3>
-            <p className="text-[10px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug sm:leading-relaxed font-light">HCI, UI/UX, and Web Development projects</p>
+            <p className="text-[10px] sm:text-sm text-gray-500 dark:text-gray-400 leading-snug sm:leading-relaxed font-light">Business dashboards, full-stack websites and mobile applications</p>
           </motion.div>
         </div>
 

@@ -2,7 +2,7 @@ const projectsData = [
   {
     id: 1,
     title: "SEO PLUS SellerDesk LK",
-    type: "Business / POS",
+    type: "Full-Stack / POS",
     description: "A mobile-first workspace for Sri Lankan businesses to manage orders, inventory, customers and payment records.",
     techStack: ["React", "TypeScript", "Supabase", "PostgreSQL", "Vite"],
     image: "/projects/sellerdesk.svg",
@@ -16,7 +16,7 @@ const projectsData = [
   {
     id: 2,
     title: "SEO PLUS E-Solutions",
-    type: "Business / Web",
+    type: "Web Development",
     description: "A business website presenting SEO PLUS web development, digital marketing and technology services.",
     techStack: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
     image: "/projects/seo-plus.png",
@@ -30,7 +30,7 @@ const projectsData = [
   {
     id: 3,
     title: "Hasthakala",
-    type: "Mobile / HCI",
+    type: "Mobile Development",
     description: "A multilingual mobile marketplace connecting Sri Lankan artisans with buyers of authentic local handicrafts.",
     techStack: ["Flutter", "Dart", "Firebase", "Firestore"],
     image: "/projects/hasthakala.jpg",
@@ -61,8 +61,8 @@ const projectsData = [
   {
     id: 5,
     title: "FitFlow Redesign",
-    type: "HCI / Architecture",
-    description: "An HCI fitness-app redesign project documenting technology choices and architecture for an improved user experience.",
+    type: "App Design / Architecture",
+    description: "An academic fitness-app redesign project documenting technology choices and architecture for an improved user experience.",
     techStack: ["React Native", "Expo", "FastAPI", "Supabase"],
     image: "/projects/fitflow.png",
     imageAlt: "FitFlow architecture diagram from the project repository",

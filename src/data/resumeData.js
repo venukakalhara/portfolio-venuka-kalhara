@@ -16,7 +16,7 @@ const educationData = [
     institution: "SLIIT (Sri Lanka Institute of Information Technology)",
     degree: "BSc (Hons) in Information Technology",
     duration: "2023 - Present",
-    description: "An Information Technology undergraduate specializing in software engineering, modern web technologies, and interactive UI/UX design. Passionate about building robust, scalable web applications and solving real-world problems with clean, efficient code."
+    description: "Information Technology undergraduate focused on software development, web technologies and databases, applying coursework through full-stack web and mobile projects."
   },
   {
     id: 2,
@@ -31,19 +31,20 @@ const experienceData = [];
 
 const skillsData = {
   coding: [
-    { name: "React.js", level: 90 },
-    { name: "JavaScript (ES6+)", level: 88 },
-    { name: "Tailwind CSS", level: 90 },
-    { name: "HTML5 & CSS3", level: 95 },
-    { name: "Node.js & Express.js", level: 80 },
-    { name: "MongoDB & SQL", level: 82 }
+    { name: "React & Next.js" },
+    { name: "JavaScript & TypeScript" },
+    { name: "HTML & CSS" },
+    { name: "Tailwind CSS" },
+    { name: "Responsive Interfaces" },
+    { name: "Flutter & Dart" }
   ],
   professional: [
-    { name: "UI/UX Design & Figma", level: 92 },
-    { name: "Wireframing & Prototyping", level: 90 },
-    { name: "User Research & Journey Mapping", level: 95 },
-    { name: "Usability Testing", level: 88 },
-    { name: "Git & GitHub", level: 85 }
+    { name: "Node.js & Express.js" },
+    { name: "PostgreSQL & MongoDB" },
+    { name: "Supabase & Firebase" },
+    { name: "Authentication & Data Access" },
+    { name: "Git & GitHub" },
+    { name: "Playwright Testing" }
   ]
 };
 

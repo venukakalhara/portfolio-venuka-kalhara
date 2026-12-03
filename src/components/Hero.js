@@ -1,18 +1,9 @@
 import { motion } from "framer-motion";
-import useTypingEffect from "../hooks/useTypingEffect";
 import DefaultAvatar from "./DefaultAvatar";
 import profileImg from "../images/profile.jpeg";
 
 const Hero = () => {
-  const skills = [
-    "Software Engineering Student",
-    "UI/UX Developer",
-    "Full Stack Developer",
-    "HCI Designer",
-    "Web Developer"
-  ];
 
-  const typedText = useTypingEffect(skills, 100, 50, 2000);
   return (
     <section id="home" className="relative flex items-center overflow-hidden pt-8 sm:pt-12 min-h-screen">
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-8 md:px-12 pt-28 sm:pt-36 pb-16 sm:pb-20 w-full">
@@ -45,7 +36,7 @@ const Hero = () => {
                 <div className="w-full h-full rounded-full overflow-hidden border-[3px] lg:border-4 border-white dark:border-[#121212] bg-white dark:bg-[#121212]">
                 <img
                   src={profileImg}
-                  alt="Venuka Kalhara Jayawardana - Software Engineering Student & UI/UX Developer"
+                  alt="Venuka Kalhara Jayawardana - Full-Stack Developer"
                   itemProp="image"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                   onError={(e) => {
@@ -98,9 +89,8 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.25 }}
               className="text-lg sm:text-xl font-medium text-gray-800 dark:text-white mb-6 min-h-[2rem]"
             >
-              I build web solutions as a{" "}
-              <span className="font-bold underline decoration-indigo-500 decoration-2 underline-offset-4 bg-gradient-to-r from-gray-900 to-gray-950 dark:from-white dark:to-gray-100 bg-clip-text text-transparent">{typedText}</span>
-              <span className="inline-block w-0.5 h-5 bg-gray-900 dark:bg-white ml-1 animate-pulse" />
+              Full-Stack Developer{" "}
+              <span className="font-bold underline decoration-indigo-500 decoration-2 underline-offset-4 bg-gradient-to-r from-gray-900 to-gray-950 dark:from-white dark:to-gray-100 bg-clip-text text-transparent">| IT Undergraduate</span>
             </motion.p>
 
             <motion.p
@@ -109,7 +99,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-sm sm:text-base md:text-lg text-gray-600 dark:text-gray-400 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0 font-light"
             >
-              I am a passionate IT Undergraduate at SLIIT specializing in software development, UI/UX design, and Human-Computer Interaction (HCI). I love building intuitive, user-centered web applications and exploring modern software solutions.
+              I build web applications from responsive interfaces to backend services and databases. As an IT undergraduate at SLIIT, I work with React, Next.js, Node.js and SQL to turn practical business needs into working software.
             </motion.p>
 
             {/* CTA Buttons */}
