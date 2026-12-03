@@ -1,9 +1,19 @@
 import { motion } from "framer-motion";
+import useTypingEffect from "../hooks/useTypingEffect";
 import DefaultAvatar from "./DefaultAvatar";
 import profileImg from "../images/profile.jpeg";
 
-const Hero = () => {
+const roles = [
+  "Software Engineer",
+  "Full-Stack Developer",
+  "Frontend Developer",
+  "Backend Developer",
+  "Web Developer",
+  "Mobile Application Developer"
+];
 
+const Hero = () => {
+  const typedText = useTypingEffect(roles, 100, 50, 2000);
   return (
     <section id="home" className="relative flex items-center overflow-hidden pt-8 sm:pt-12 min-h-screen">
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-8 md:px-12 pt-28 sm:pt-36 pb-16 sm:pb-20 w-full">
@@ -89,8 +99,9 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.25 }}
               className="text-lg sm:text-xl font-medium text-gray-800 dark:text-white mb-6 min-h-[2rem]"
             >
-              Full-Stack Developer{" "}
-              <span className="font-bold underline decoration-indigo-500 decoration-2 underline-offset-4 bg-gradient-to-r from-gray-900 to-gray-950 dark:from-white dark:to-gray-100 bg-clip-text text-transparent">| IT Undergraduate</span>
+              I build web solutions as a{" "}
+              <span className="font-bold underline decoration-indigo-500 decoration-2 underline-offset-4 bg-gradient-to-r from-gray-900 to-gray-950 dark:from-white dark:to-gray-100 bg-clip-text text-transparent">{typedText}</span>
+              <span aria-hidden="true" className="inline-block w-0.5 h-5 bg-gray-900 dark:bg-white ml-1 animate-pulse" />
             </motion.p>
 
             <motion.p
