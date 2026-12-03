@@ -46,11 +46,11 @@ Open [localhost:3000](http://localhost:3000) to view the website.
 
 The contact form uses Web3Forms to forward enquiries to the email address associated with its access key.
 
-1. Create an access key at [Web3Forms](https://web3forms.com) using **venukakalharaofficial@gmail.com** and complete its email verification.
-2. Copy `.env.example` to `.env.local` and replace the placeholder with that key.
-3. Restart `npm start` after changing the key. For a deployed site, rebuild and deploy again; React includes this value at build time.
-4. If building through a hosting provider or CI, set `REACT_APP_WEB3FORMS_ACCESS_KEY` in that build environment as well.
-5. Submit a test enquiry and confirm it arrives in Gmail, checking Spam if necessary.
+The public form access key for **venukakalharaofficial@gmail.com** is configured in `src/data/contactConfig.js`, so deployments do not depend on an untracked local environment file. Web3Forms access keys are public identifiers, not email account passwords.
+
+To use a different recipient, create a key at [Web3Forms](https://web3forms.com) for that email address and update the configuration. Optionally override it with `REACT_APP_WEB3FORMS_ACCESS_KEY` in `.env.local` or the hosting build environment.
+
+Restart `npm start` after environment changes. For a deployed site, rebuild and deploy again. Submit a test enquiry and confirm it arrives in Gmail, checking Spam if necessary.
 
 Messages include the sender's name, email, subject, mobile number, and message. Replying to the notification uses the client's email address. A successful form response confirms API acceptance; check the inbox to verify delivery.
 

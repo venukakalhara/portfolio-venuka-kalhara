@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { contactAccessKey } from "../data/contactConfig";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -22,7 +23,7 @@ const Contact = () => {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    const accessKey = process.env.REACT_APP_WEB3FORMS_ACCESS_KEY?.trim();
+    const accessKey = contactAccessKey;
     
     if (!accessKey || accessKey === "your_web3forms_access_key_here" || accessKey === "") {
       console.error("Web3Forms Access Key is missing. Please set REACT_APP_WEB3FORMS_ACCESS_KEY in your .env file.");
