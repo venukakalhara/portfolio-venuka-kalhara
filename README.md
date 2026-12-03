@@ -42,6 +42,18 @@ npm start
 
 Open [localhost:3000](http://localhost:3000) to view the website.
 
+## Contact Form Email Setup
+
+The contact form uses Web3Forms to forward enquiries to the email address associated with its access key.
+
+1. Create an access key at [Web3Forms](https://web3forms.com) using **venukakalharaofficial@gmail.com** and complete its email verification.
+2. Copy `.env.example` to `.env.local` and replace the placeholder with that key.
+3. Restart `npm start` after changing the key. For a deployed site, rebuild and deploy again; React includes this value at build time.
+4. If building through a hosting provider or CI, set `REACT_APP_WEB3FORMS_ACCESS_KEY` in that build environment as well.
+5. Submit a test enquiry and confirm it arrives in Gmail, checking Spam if necessary.
+
+Messages include the sender's name, email, subject, mobile number, and message. Replying to the notification uses the client's email address. A successful form response confirms API acceptance; check the inbox to verify delivery.
+
 ## Production Build
 
 ```bash

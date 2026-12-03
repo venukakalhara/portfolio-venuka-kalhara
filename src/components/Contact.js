@@ -18,10 +18,11 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (isSubmitting) return;
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    const accessKey = process.env.REACT_APP_WEB3FORMS_ACCESS_KEY;
+    const accessKey = process.env.REACT_APP_WEB3FORMS_ACCESS_KEY?.trim();
     
     if (!accessKey || accessKey === "your_web3forms_access_key_here" || accessKey === "") {
       console.error("Web3Forms Access Key is missing. Please set REACT_APP_WEB3FORMS_ACCESS_KEY in your .env file.");
@@ -39,16 +40,18 @@ const Contact = () => {
         },
         body: JSON.stringify({
           access_key: accessKey,
+          from_name: "Venuka Kalhara Portfolio",
+          replyto: formData.email,
           name: formData.name,
           email: formData.email,
-          subject: formData.subject,
+          subject: `Portfolio enquiry: ${formData.subject}`,
           phone: formData.mobile,
           message: formData.message,
         }),
       });
 
       const result = await response.json();
-      if (result.success) {
+      if (response.ok && result.success === true) {
         setSubmitStatus("success");
         setFormData({
           name: "",
@@ -131,7 +134,7 @@ const Contact = () => {
             <span className="text-4xl mb-4">🎉</span>
             <h3 className="text-lg font-bold text-emerald-600 dark:text-emerald-400 mb-2">Message Sent Successfully!</h3>
             <p className="text-sm text-gray-500 dark:text-gray-400 font-light max-w-md">
-              Thank you for reaching out. I have received your message and will get back to you as soon as possible.
+              Thank you for reaching out. Your message has been submitted successfully. I will get back to you as soon as possible.
             </p>
             <button
               onClick={() => setSubmitStatus(null)}
@@ -150,23 +153,10 @@ const Contact = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             {submitStatus === "config_error" && (
-              <div className="p-4 rounded-2xl border border-amber-500/20 bg-amber-500/5 text-amber-600 dark:text-amber-400 text-xs font-medium space-y-2 text-left">
-                <p className="font-bold flex items-center gap-1">⚠️ Web3Forms Access Key is Missing</p>
-                <p className="font-light">
-                  To receive messages, please add your Web3Forms key to the <code className="bg-amber-500/10 px-1 py-0.5 rounded font-mono">.env</code> file in the portfolio root folder:
-                </p>
-                <pre className="bg-black/10 dark:bg-white/5 p-2 rounded font-mono text-[10px] overflow-x-auto text-gray-700 dark:text-gray-300">
-                  REACT_APP_WEB3FORMS_ACCESS_KEY=your_key_here
-                </pre>
-                <p className="font-light">
-                  Get a free key instantly at{" "}
-                  <a
-                    href="https://web3forms.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline font-semibold hover:text-amber-700 dark:hover:text-amber-300"
-                  >
-                    web3forms.com
+              <div role="alert" className="p-4 rounded-2xl border border-amber-500/20 bg-amber-500/5 text-amber-600 dark:text-amber-400 text-xs font-medium text-left">
+                <p>The contact form is temporarily unavailable. Please email me directly at{" "}
+                  <a href="mailto:venukakalharaofficial@gmail.com" className="underline font-semibold">
+                    venukakalharaofficial@gmail.com
                   </a>.
                 </p>
               </div>
