@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
-  "homepage": "https://venukakalhara.github.io",
+  "homepage": "https://www.venukakalhara.me",
   "private": true,
   "dependencies": {
     "ajv": "^8.20.0",
