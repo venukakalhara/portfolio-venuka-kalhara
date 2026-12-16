@@ -424,3 +424,57 @@
     }
   }
 }
+
+/* Technology tiles: lift, soft glow, and a single playful icon bounce. */
+.tech-card {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+  transition: translate 280ms ease, border-color 280ms ease, box-shadow 280ms ease, background-color 280ms ease;
+}
+.tech-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(ellipse at 50% 25%, rgba(99, 102, 241, 0.2), rgba(52, 211, 153, 0.06) 65%, transparent);
+  opacity: 0;
+  transition: opacity 280ms ease;
+}
+.tech-card-icon {
+  transition: transform 280ms ease, filter 280ms ease;
+}
+.tech-card:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 4px;
+}
+.tech-card:focus-visible::before { opacity: 1; }
+.tech-card:focus-visible .tech-card-icon { transform: translateY(-3px) scale(1.12); }
+@media (hover: hover) and (pointer: fine) {
+  .tech-card:hover {
+    translate: 0 -7px;
+    border-color: rgba(129, 140, 248, 0.35);
+    background-color: rgba(99, 102, 241, 0.04);
+    box-shadow: 0 12px 30px -12px rgba(99, 102, 241, 0.4);
+  }
+  .tech-card:hover::before { opacity: 1; }
+  .tech-card:hover .tech-card-icon {
+    animation: tech-icon-bounce 650ms ease both;
+    filter: drop-shadow(0 4px 8px rgba(99, 102, 241, 0.35));
+  }
+}
+@keyframes tech-icon-bounce {
+  0% { transform: translateY(0) scale(1) rotate(0); }
+  35% { transform: translateY(-7px) scale(1.16) rotate(-8deg); }
+  65% { transform: translateY(-2px) scale(1.1) rotate(5deg); }
+  100% { transform: translateY(-3px) scale(1.12) rotate(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tech-card, .tech-card::before, .tech-card-icon { transition: none; }
+  .tech-card:hover { translate: none; }
+  .tech-card:hover .tech-card-icon, .tech-card:focus-visible .tech-card-icon {
+    animation: none;
+    transform: none;
+  }
+}

@@ -240,13 +240,15 @@ const About = () => {
             {technologies.map((tech, index) => (
               <motion.div
                 key={tech.name}
-                className="bg-transparent border border-transparent p-1.5 sm:p-3 transition-all duration-300 hover:bg-black/[0.02] dark:hover:bg-white/[0.02] hover:scale-[1.03] rounded-xl sm:rounded-2xl text-center group"
+                className="tech-card border border-transparent p-1.5 sm:p-3 rounded-xl sm:rounded-2xl text-center group"
+                tabIndex={0}
+                aria-label={tech.name}
                 initial={{ opacity: 0, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.03 }}
               >
-                <div className="w-7 h-7 sm:w-10 sm:h-10 mx-auto mb-1.5 sm:mb-2.5 transition-transform duration-300 group-hover:scale-105">
+                <div className="tech-card-icon w-7 h-7 sm:w-10 sm:h-10 mx-auto mb-1.5 sm:mb-2.5">
                   <TechIcon name={tech.name} />
                 </div>
                 <h4 className="text-[9px] sm:text-xs font-medium text-gray-700 dark:text-gray-300 group-hover:text-gray-900 dark:group-hover:text-white transition-colors leading-tight">{tech.name}</h4>
