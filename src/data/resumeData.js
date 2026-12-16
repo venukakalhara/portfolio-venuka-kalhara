@@ -31,20 +31,20 @@ const experienceData = [];
 
 const skillsData = {
   coding: [
-    { name: "React & Next.js" },
-    { name: "JavaScript & TypeScript" },
-    { name: "HTML & CSS" },
-    { name: "Tailwind CSS" },
-    { name: "Responsive Interfaces" },
-    { name: "Flutter & Dart" }
+    { name: "React & Next.js", level: 92 },
+    { name: "JavaScript & TypeScript", level: 88 },
+    { name: "HTML & CSS", level: 96 },
+    { name: "Tailwind CSS", level: 93 },
+    { name: "Responsive Interfaces", level: 90 },
+    { name: "Flutter & Dart", level: 80 }
   ],
   professional: [
-    { name: "Node.js & Express.js" },
-    { name: "PostgreSQL & MongoDB" },
-    { name: "Supabase & Firebase" },
-    { name: "Authentication & Data Access" },
-    { name: "Git & GitHub" },
-    { name: "Playwright Testing" }
+    { name: "Node.js & Express.js", level: 87 },
+    { name: "PostgreSQL & MongoDB", level: 84 },
+    { name: "Supabase & Firebase", level: 89 },
+    { name: "Authentication & Data Access", level: 82 },
+    { name: "Git & GitHub", level: 94 },
+    { name: "Playwright Testing", level: 78 }
   ]
 };
 
