@@ -58,6 +58,15 @@ const skillsData = {
 
 const certificatesData = [
   {
+    id: 7,
+    title: "Software Engineer Intern",
+    organization: "HackerRank",
+    year: "2026",
+    image: process.env.PUBLIC_URL + "/certificates/software-engineer-intern.png",
+    pdf: process.env.PUBLIC_URL + "/certificates/software-engineer-intern.pdf",
+    link: "https://www.hackerrank.com/certificates/iframe/afada0e9b3f2"
+  },
+  {
     id: 1,
     title: "CRUD Operations in MongoDB",
     organization: "MongoDB University",
