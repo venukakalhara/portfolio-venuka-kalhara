@@ -58,22 +58,83 @@ const projectsData = [
     problem: "Gemstone browsing benefits from clear imagery and a well-organized online presentation.",
     solution: "Combines a responsive interface with dedicated gemstone assets and modern web components."
   },
-  {
-    id: 5,
-    title: "FitFlow Redesign",
-    type: "App Design / Architecture",
-    description: "An academic fitness-app redesign project documenting technology choices and architecture for an improved user experience.",
-    techStack: ["React Native", "Expo", "FastAPI", "Supabase"],
-    image: "/projects/fitflow.png",
-    imageAlt: "FitFlow architecture diagram from the project repository",
-    imageFit: "contain",
-    github: "https://github.com/venukakalhara/Fitflow-Redesign-",
-    link: null,
-    client: "SLIIT / IT3060 HCI",
-    overview: "Technology selection and architecture work for the FitFlow redesign, with a comparison matrix and architecture decision record. The listed technologies represent the proposed stack.",
-    problem: "A fitness-app redesign needs technology decisions that support accessibility, engagement and cross-platform use.",
-    solution: "Documents an Expo client, FastAPI services and Supabase data layer, including the reasoning behind the proposed architecture."
-  }
+{
+    "id": 5,
+    "title": "Ceylon Charika",
+    "type": "Travel / Web",
+    "description": "A Sri Lanka trip-planning experience with destination discovery, custom itineraries and saved journeys.",
+    "techStack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "React"
+    ],
+    "image": "/projects/ceylon-charika.svg",
+    "imageAlt": "Ceylon Charika custom concept cover illustration",
+    "github": "https://github.com/venukakalhara/ceylon-charika",
+    "link": null,
+    "overview": "An evolving travel platform with a map-based planner, itinerary downloads and account trip saving.",
+    "problem": "Travellers need a simple way to turn Sri Lankan destinations into a personal itinerary.",
+    "solution": "Connects destination exploration with a step-by-step trip planner. Booking and supplier integrations remain in development."
+},
+{
+    "id": 6,
+    "title": "SEO PLUS Partners",
+    "type": "Full-Stack / Portal",
+    "description": "A mobile-friendly sales partner workspace for leads, business visits and partner administration.",
+    "techStack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS"
+    ],
+    "image": "/projects/seo-plus-partners.svg",
+    "imageAlt": "SEO PLUS Partners custom concept cover illustration",
+    "github": "https://github.com/venukakalhara/seo-plus-partners",
+    "link": null,
+    "overview": "A partner portal with account workflows, agent approvals and a database-backed operational workspace.",
+    "problem": "Sales partners and administrators need a shared view of leads, follow-ups and partner applications.",
+    "solution": "Organizes leads, visits and partner reviews with role-based access. Live authentication and email verification still require validation."
+},
+{
+    "id": 7,
+    "title": "UniFlowEvents",
+    "type": "Full-Stack / Events",
+    "description": "A university event platform bringing event discovery, food pre-orders, parking and feedback together.",
+    "techStack": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "TypeScript"
+    ],
+    "image": "/projects/uniflow-events.svg",
+    "imageAlt": "UniFlowEvents custom concept cover illustration",
+    "github": "https://github.com/Janith854/UniFlowEvents",
+    "link": null,
+    "overview": "A campus events system with student-facing discovery and organizer dashboards.",
+    "problem": "Disconnected event, catering and parking workflows complicate the campus event experience.",
+    "solution": "Combines event filtering, food ordering, parking reservations and administrative oversight in one platform."
+},
+{
+    "id": 8,
+    "title": "Smart Campus Operations Hub",
+    "type": "Full-Stack / Campus",
+    "description": "A centralized university platform for communication, event planning and administrative operations.",
+    "techStack": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Framer Motion"
+    ],
+    "image": "/projects/smart-campus.svg",
+    "imageAlt": "Smart Campus Operations Hub custom concept cover illustration",
+    "github": "https://github.com/Janith854/Smart-Campus-Operations-Hub",
+    "link": null,
+    "overview": "A campus management project supporting students, lecturers and university administrators.",
+    "problem": "University teams need a coordinated way to manage daily communication and campus workflows.",
+    "solution": "Brings campus communication, planning and administration into a shared web application."
+}
 ];
 
 export default projectsData;
