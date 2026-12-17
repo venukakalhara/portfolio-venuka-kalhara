@@ -31,8 +31,8 @@ const experienceData = [
   {
     id: 1,
     position: "Web Developer",
-    company: "SEO PLUS E-Solutions ? My small startup",
-    period: "2022 ? Present",
+    company: "SEO PLUS E-Solutions (My small startup)",
+    period: "2022 - Present",
     description: "Built a Next.js and TypeScript website for my small startup, SEO PLUS E-Solutions, with a service catalogue, project gallery and order tracking."
   }
 ];
