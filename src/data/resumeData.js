@@ -58,6 +58,15 @@ const skillsData = {
 
 const certificatesData = [
   {
+    id: 8,
+    title: "Software Engineer",
+    organization: "HackerRank",
+    year: "2026",
+    image: process.env.PUBLIC_URL + "/certificates/software-engineer.png",
+    pdf: process.env.PUBLIC_URL + "/certificates/software-engineer.pdf",
+    link: "https://www.hackerrank.com/certificates/iframe/d2cdbed800b4"
+  },
+  {
     id: 7,
     title: "Software Engineer Intern",
     organization: "HackerRank",
